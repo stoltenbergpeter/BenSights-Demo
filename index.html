@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>URL Param Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow" id="eyebrow">GitHub Pages demo</p>
+          <h1 id="page-title">URL Param Viewer</h1>
+          <p id="page-subtitle">
+            Add query parameters to the URL and this page will display them here.
+          </p>
+        </div>
+
+        <a class="example-link" href="?title=Launch%20Status&subtitle=Everything%20is%20green&name=Avery&status=Ready&items=Docs,Design,Deploy&color=teal">
+          Try an example
+        </a>
+      </section>
+
+      <section class="summary-grid" aria-label="Highlighted URL data">
+        <article class="panel accent-panel">
+          <span class="label">Greeting</span>
+          <strong id="greeting">Hello there</strong>
+          <p id="greeting-detail">Pass ?name=YourName to personalize this.</p>
+        </article>
+
+        <article class="panel">
+          <span class="label">Status</span>
+          <strong id="status-value">Waiting for params</strong>
+          <p id="status-detail">Use ?status=Ready or any value you want.</p>
+        </article>
+
+        <article class="panel">
+          <span class="label">Items</span>
+          <strong id="item-count">0 listed</strong>
+          <ul class="item-list" id="item-list">
+            <li>Add ?items=one,two,three</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="panel params-panel" aria-labelledby="params-heading">
+        <div class="panel-heading">
+          <div>
+            <span class="label">Current URL</span>
+            <h2 id="params-heading">All URL Parameters</h2>
+          </div>
+          <button class="copy-button" id="copy-link" type="button">Copy link</button>
+        </div>
+
+        <p class="empty-state" id="empty-state">
+          No query parameters yet. Add something like
+          <code>?name=Sam&amp;status=Online</code> to the address bar.
+        </p>
+
+        <div class="table-wrap" id="params-table-wrap" hidden>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Parameter</th>
+                <th scope="col">Value</th>
+              </tr>
+            </thead>
+            <tbody id="params-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel helper-panel" aria-labelledby="helper-heading">
+        <span class="label">Quick reference</span>
+        <h2 id="helper-heading">Try These URL Params</h2>
+        <div class="examples">
+          <code>?title=Project%20Dashboard</code>
+          <code>?subtitle=Updated%20from%20the%20URL</code>
+          <code>?name=Jordan</code>
+          <code>?status=Online</code>
+          <code>?items=Alpha,Beta,Gamma</code>
+          <code>?color=rose</code>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
